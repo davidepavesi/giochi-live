@@ -1,4 +1,4 @@
-const CACHE_NAME = 'giochi-live-hub-v3';
+const CACHE_NAME = 'giochi-live-hub-v4';
 const FILES_TO_CACHE = [
   './',
   './index.html',
@@ -7,7 +7,8 @@ const FILES_TO_CACHE = [
   './icon-512.png',
   './OK.png',
   './RUOTA.png',
-  './MILIONARIO.png'
+  './MILIONARIO.png',
+  './MILIONARIO_1V1.png'
 ];
 
 self.addEventListener('install', (event) => {
